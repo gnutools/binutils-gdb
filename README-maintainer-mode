@@ -12,8 +12,8 @@ find the sources for these in the respective upstream directories:
 
 The required versions of the tools for this tree are:
 
-  autoconf 2.69
-  automake 1.15.1
+  autoconf 2.73
+  automake 1.19
   libtool 2.2.6
   gettext 0.16.1
 
